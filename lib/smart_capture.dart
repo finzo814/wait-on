@@ -1,5 +1,4 @@
 import 'dart:convert';
-import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:speech_to_text/speech_to_text.dart' as stt;
@@ -36,7 +35,7 @@ class _SmartCapturePageState extends State<SmartCapturePage> {
     final available=await speech.initialize(onStatus:(v){if(v=='done'||v=='notListening'){if(mounted)setState(()=>listening=false);}},onError:(e){if(mounted)setState(()=>info='Mikrofon: ${e.errorMsg}');});
     if(!available){if(mounted)setState(()=>info='Pengenalan suara tidak tersedia. Cek izin mikrofon dan layanan speech Android.');return;}
     setState(()=>listening=true);
-    await speech.listen(localeId:'id_ID',onResult:(result){if(mounted)setState(()=>text.text=result.recognizedWords);});
+    await speech.listen(listenOptions: stt.SpeechListenOptions(localeId: 'id_ID'), onResult:(result){if(mounted)setState(()=>text.text=result.recognizedWords);});
   }
   void parseText(){
     final raw=text.text.trim();if(raw.isEmpty)return;
@@ -58,7 +57,7 @@ class _SmartCapturePageState extends State<SmartCapturePage> {
       if(ocr.trim().isNotEmpty){setState(()=>text.text=ocr);parseText();}
       if(visionUrl.isNotEmpty){
         try{
-          final bytes=await File(image.path).readAsBytes();
+          final bytes=await image.readAsBytes();
           final response=await http.post(Uri.parse(visionUrl),headers:{'Content-Type':'application/json'},body:jsonEncode({'image_base64':base64Encode(bytes),'ocr_text':ocr})).timeout(const Duration(seconds:35));
           if(response.statusCode!=200)throw Exception('HTTP ${response.statusCode}');
           final data=jsonDecode(response.body) as Map<String,dynamic>;

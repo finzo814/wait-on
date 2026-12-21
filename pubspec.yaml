@@ -1,14 +1,18 @@
 name: waiton_flutter
-description: WaitOn - manajemen aktivitas dan pengingat offline
+description: WaitOn - All-in-One Life Management
 publish_to: none
-version: 1.0.0+1
+version: 2.0.2+6
 environment:
   sdk: '>=3.4.0 <4.0.0'
 dependencies:
   flutter:
     sdk: flutter
+  flutter_localizations:
+    sdk: flutter
   shared_preferences: ^2.3.2
   flutter_local_notifications: ^18.0.1
+  alarm: ^5.15.0
+  permission_handler: ^11.3.1
   timezone: ^0.10.0
   flutter_timezone: ^4.1.0
   intl: ^0.20.2
@@ -16,5 +20,9 @@ dependencies:
   image_picker: ^1.1.2
   google_mlkit_text_recognition: ^0.15.0
   http: ^1.3.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
 flutter:
   uses-material-design: true
