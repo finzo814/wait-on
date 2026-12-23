@@ -21,20 +21,6 @@ Smart Reminder	Notifikasi dan alarm Android dengan opsi Matikan dan Tunda 5 meni
 Calendar Planner	Menampilkan agenda berdasarkan tanggal.
 Focus Dashboard & Weekly Report	Menampilkan statistik dan ringkasan aktivitas mingguan.
 Smart Capture	Memasukkan aktivitas melalui teks, suara bahasa Indonesia dan OCR foto.
-Tampilan aplikasi
-Berikut 12 screenshot dokumentasi tampilan WaitOn versi 2.0.2 dengan data contoh.
-Home	Aktivitas
-"<img src=""docs/screenshots/01-home.png"" width=""240"" alt=""Home WaitOn"">"	"<img src=""docs/screenshots/02-aktivitas.png"" width=""240"" alt=""Aktivitas"">"
-Kebiasaan	Goals & Targets
-"<img src=""docs/screenshots/03-kebiasaan.png"" width=""240"" alt=""Kebiasaan"">"	"<img src=""docs/screenshots/04-goals-target.png"" width=""240"" alt=""Goals dan Targets"">"
-Kalender	Focus Dashboard
-"<img src=""docs/screenshots/05-kalender.png"" width=""240"" alt=""Kalender"">"	"<img src=""docs/screenshots/06-focus-dashboard.png"" width=""240"" alt=""Focus Dashboard"">"
-Weekly Report	Pengaturan
-"<img src=""docs/screenshots/07-weekly-report.png"" width=""240"" alt=""Weekly Report"">"	"<img src=""docs/screenshots/08-pengaturan.png"" width=""240"" alt=""Pengaturan"">"
-Kategori	Smart Capture
-"<img src=""docs/screenshots/09-kategori-aktivitas.png"" width=""240"" alt=""Kategori"">"	"<img src=""docs/screenshots/10-smart-capture.png"" width=""240"" alt=""Smart Capture"">"
-Tambah Aktivitas	Detail Aktivitas
-"<img src=""docs/screenshots/11-tambah-aktivitas.png"" width=""240"" alt=""Tambah Aktivitas"">"	"<img src=""docs/screenshots/12-detail-aktivitas.png"" width=""240"" alt=""Detail Aktivitas"">"
 Teknologi dan arsitektur
 - Flutter & Dart: antarmuka dan logika aplikasi.
 - ChangeNotifier & SharedPreferences: pengelolaan state serta penyimpanan data lokal.
@@ -81,11 +67,11 @@ Paket	Lokasi output
 APK	build/app/outputs/flutter-apk/app-release.apk
 AAB	build/app/outputs/bundle/release/app-release.aab
 Checklist publikasi Google Play
-- [x] Identitas aplikasi, deskripsi dan dokumentasi screenshot disiapkan.
+- [x] Identitas aplikasi dan deskripsi disiapkan.
 - [x] Draf privasi, izin dan langkah build didokumentasikan.
 - [ ] Finalisasi application ID, ikon, identitas pengembang, signing dan lisensi aset/source.
 - [ ] Uji build final pada Android, termasuk alarm dan izin sensitif.
-- [ ] Siapkan AAB bertanda tangan, screenshot aktual dan materi promosi.
+- [ ] Siapkan AAB bertanda tangan dan aset store listing yang diperlukan.
 - [ ] Lengkapi kebijakan privasi publik, Data Safety, rating konten, audiens dan deklarasi iklan.
 - [ ] Unggah ke Play Console, penuhi ketentuan pengujian dan ajukan review.
 Publikasi harus mengikuti aturan komunitas dan kebijakan Google Play yang berlaku, termasuk perlindungan data, penggunaan izin yang wajar, hak cipta dan informasi promosi yang sesuai dengan fungsi aplikasi.
